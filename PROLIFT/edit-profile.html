@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang=”en”>
+<head>
+  <meta charset=”UTF-8”>
+  <meta name=”viewport” content=”width=device-width, initial-scale=1.0”>
+  <title>Edit Profile – Heavy Machines</title>
+  <link rel=”stylesheet” href=”edit-profile.css”>
+</head>
+<body>
+  <header class=”site-header”>
+    <div class=”header-inner”>
+      <div class=”logo”>
+        <a href=”index.html”><img src=”logo.png” alt=”Heavy Machines Logo”></a>
+      </div>
+      <nav class=”main-nav”>
+        <a href=”index.html”>Home</a>
+        <a href=”products.html”>Products</a>
+        <a href=”contact.html”>Contact</a>
+        <a href=”cart.html”>Cart</a>
+        <a href=”dashboard.html”>Dashboard</a>
+        <a href=”logout.html”>Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class=”auth-container”>
+    <h1>Edit Profile</h1>
+    <form class=”auth-form” action=”#” method=”post”>
+      <label for=”fullname”>Full Name</label>
+      <input type=”text” id=”fullname” name=”fullname” value=”John Doe” required>
+
+      <label for=”email”>Email Address</label>
+      <input type=”email” id=”email” name=”email” value=johndoe@email.com required>
+
+      <label for=”phone”>Phone Number</label>
+      <input type=”tel” id=”phone” name=”phone” value=”+254700123456” required>
+
+      <label for=”password”>New Password</label>
+      <input type=”password” id=”password” name=”password” placeholder=”Enter new password”>
+
+      <label for=”confirm-password”>Confirm New Password</label>
+      <input type=”password” id=”confirm-password” name=”confirm-password” placeholder=”Confirm new password”>
+
+      <button type=”submit” class=”btn”>Save Changes</button>
+      <p><a href=”dashboard.html”>Back to Dashboard</a></p>
+    </form>
+  </main>
+
+  <footer class=”site-footer”>
+    <div class=”footer-inner”>
+      <p>&copy; 2025 Heavy Machines. All rights reserved.</p>
+      <nav class=”footer-nav”>
+        <a href=”#”>Privacy</a>
+        <a href=”#”>Terms</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

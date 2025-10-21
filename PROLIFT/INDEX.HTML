@@ -1,0 +1,295 @@
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ProLift Heavy Machinery — Home</title>
+  <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body>
+  <!-- Top navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='40'><rect rx='6' width='140' height='40' fill='%23222222'/><text x='12' y='26' font-family='Arial' font-size='16' fill='%23FFD100'>ProLift</text><text x='76' y='26' font-family='Arial' font-size='12' fill='%23FFFFFF'>Machinery</text></svg>" alt="ProLift logo">
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+        <button id="cartBtn" class="cart-btn" aria-label="Open cart">Cart (<span id="cartCount">0</span>)</button>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Buy Heavy Machinery With Us</h1>
+      <p>We specialize in Exporting all kinds of New & Refurbished Heavy Machines used across
+        all sector including: Construction, Mining, Agriculture, Logistics etc,  to all 
+        parts of the world.
+      </p>
+      <a href="#categories" class="btn">Browse Categories</a>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section id="categories" class="categories container">
+    <h2>Categories</h2>
+    <p class="muted">Click a category to view all models</p>
+    <div class="category-grid">
+      <a class="category-card" href="Bulldozers.html">
+        <img src="category img/bulldozer.jpg" alt="Bulldozers">
+        <h3>Bulldozers</h3>
+      </a>
+
+      <a class="category-card" href="Excavators.html">
+       <img src="category img/Excavator.jpg" alt="excavator">
+        <h3>Excavators</h3>
+      </a>
+
+     
+       <a class="category-card" href="Cranes.html">
+        <img src="category img/crane.jpg" alt="Cranes">
+        <h3>Cranes</h3>
+      </a>
+
+       <a class="category-card" href="Rollers.html">
+        <img src="category img/roller.jpg" alt="Roller">
+        <h3>Roller</h3>
+      </a>
+
+       <a class="category-card" href="Forklifts.html">
+        <img src="category img/forklift.jpg" alt="forklift">
+        <h3>Forklifts</h3>
+      </a>
+
+       <a class="category-card" href="Mixer.html">
+        <img src="category img/mixer.jpg" alt="mixer">
+        <h3>Mixer</h3>
+      </a>
+
+      <a class="category-card" href="Loaders.html">
+        <img src="category img/loader.jpg" alt="Wheel Loaders">
+        <h3>Wheel Loaders</h3>
+      </a>
+
+      <a class="category-card" href="Graders.html">
+        <img src="category img/grader.jpg" alt="Graders">
+        <h3>Graders</h3>
+      </a>
+
+      <a class="category-card" href="DumpTruck.html">
+        <img src="category img/dump trucks.jpg" alt="Dump Trucks">
+        <h3>Dump Trucks</h3>
+      </a>
+    </div>
+  </section>
+
+  <!-- Featured Machines -->
+  <section class="featured container">
+    <h2>Featured Machines</h2>
+    <div class="products-grid" id="productsGrid">
+      <!-- Product Card template: replicated in HTML for demo; JS adds interactivity -->
+
+      <article class="product-card" data-id="p1">
+        <img src="https://via.placeholder.com/400x240?text=Caterpillar+D6+Bulldozer" alt="Caterpillar D6 Bulldozer">
+        <div class="product-body">
+          <h3 class="product-title">Caterpillar D6 Bulldozer</h3>
+          <p class="price">KSH 6,500,000</p>
+
+          <button class="desc-toggle" aria-expanded="false">Description ▾</button>
+          <div class="product-desc" hidden>
+            <p>Good working condition. 2016 model, 3,200 hours, recently serviced. Ideal for medium-sized earthworks.</p>
+            <ul>
+              <li>Engine power: 160 kW</li>
+              <li>Weight: 21,000 kg</li>
+              <li>Location: Nairobi</li>
+            </ul>
+          </div>
+
+          <div class="product-actions">
+            <button class="add-to-cart">Add to cart</button>
+            <a class="view-more" href="product.html?id=p1">View details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="p2">
+        <img src="https://via.placeholder.com/400x240?text=Komatsu+PC200+Excavator" alt="Komatsu PC200 Excavator">
+        <div class="product-body">
+          <h3 class="product-title">Komatsu PC200 Excavator</h3>
+          <p class="price">KSH 8,200,000</p>
+
+          <button class="desc-toggle" aria-expanded="false">Description ▾</button>
+          <div class="product-desc" hidden>
+            <p>Diesel hydraulic excavator. Low hours, full inspection history available.</p>
+            <ul>
+              <li>Engine power: 110 kW</li>
+              <li>Bucket: 1.0 m³</li>
+              <li>Location: Mombasa</li>
+            </ul>
+          </div>
+
+          <div class="product-actions">
+            <button class="add-to-cart">Add to cart</button>
+            <a class="view-more" href="product.html?id=p2">View details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="p3">
+        <img src="https://via.placeholder.com/400x240?text=Terex+Crane" alt="Terex Crane">
+        <div class="product-body">
+          <h3 class="product-title">Terex All-Terrain Crane</h3>
+          <p class="price">KSH 23,000,000</p>
+
+          <button class="desc-toggle" aria-expanded="false">Description ▾</button>
+          <div class="product-desc" hidden>
+            <p>50-ton capacity, well maintained. Comes with transport rigger documents.</p>
+            <ul>
+              <li>Max lift: 50 t</li>
+              <li>Year: 2014</li>
+              <li>Location: Nakuru</li>
+            </ul>
+          </div>
+
+          <div class="product-actions">
+            <button class="add-to-cart">Add to cart</button>
+            <a class="view-more" href="product.html?id=p3">View details</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ProLift Machinery</strong>
+        <p class="muted">Reliable heavy equipment marketplace</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="products.html">All Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer (hidden by default) -->
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <header>
+      <h3>Your Cart</h3>
+      <button id="closeCart" aria-label="Close cart">✕</button>
+    </header>
+    <div id="cartItems" class="cart-items">
+      <p class="muted">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <span id="cartTotal">KSH 0</span></div>
+      <button id="checkoutBtn" class="btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <div id="overlay" class="overlay" hidden></div>
+
+  <script>
+    // Mobile menu toggle
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.querySelector('.main-nav');
+    hamburger.addEventListener('click', ()=> nav.classList.toggle('open'));
+
+    // Description toggles
+    document.querySelectorAll('.desc-toggle').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        const desc = btn.nextElementSibling;
+        if(desc) {
+          const isHidden = desc.hasAttribute('hidden');
+          if(isHidden) desc.removeAttribute('hidden'); else desc.setAttribute('hidden','');
+        }
+      });
+    });
+
+    // Simple cart system (in-memory)
+    const cart = {items: []};
+    const cartCount = document.getElementById('cartCount');
+    const cartBtn = document.getElementById('cartBtn');
+    const cartDrawer = document.getElementById('cartDrawer');
+    const closeCart = document.getElementById('closeCart');
+    const overlay = document.getElementById('overlay');
+    const cartItemsEl = document.getElementById('cartItems');
+    const cartTotalEl = document.getElementById('cartTotal');
+
+    function formatKsh(n){ return 'KSH ' + n.toLocaleString(); }
+
+    function updateCartUI(){
+      cartCount.textContent = cart.items.reduce((s,i)=>s+i.qty,0);
+      if(cart.items.length===0){
+        cartItemsEl.innerHTML = '<p class="muted">Your cart is empty.</p>';
+        cartTotalEl.textContent = 'KSH 0';
+        return;
+      }
+      cartItemsEl.innerHTML = '';
+      let total = 0;
+      cart.items.forEach(it=>{
+        total += it.qty * it.price;
+        const div = document.createElement('div');
+        div.className = 'cart-item';
+        div.innerHTML = `<div class="cart-item-meta"><strong>${it.title}</strong><span>${formatKsh(it.price)}</span></div><div class="cart-item-actions">Qty: <input type='number' min='1' value='${it.qty}' data-id='${it.id}' class='cart-qty'> <button class='remove' data-id='${it.id}'>Remove</button></div>`;
+        cartItemsEl.appendChild(div);
+      });
+      cartTotalEl.textContent = formatKsh(total);
+
+      // attach listeners
+      cartItemsEl.querySelectorAll('.remove').forEach(b=>b.addEventListener('click', e=>{
+        const id = e.target.dataset.id; cart.items = cart.items.filter(x=>x.id!==id); updateCartUI();
+      }));
+      cartItemsEl.querySelectorAll('.cart-qty').forEach(inp=>inp.addEventListener('change', e=>{
+        const id = e.target.dataset.id; const val = parseInt(e.target.value) || 1;
+        const it = cart.items.find(x=>x.id===id); if(it){ it.qty = val; updateCartUI(); }
+      }));
+    }
+
+    // Add to cart handlers
+    document.querySelectorAll('.add-to-cart').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const card = btn.closest('.product-card');
+        const id = card.dataset.id;
+        const title = card.querySelector('.product-title').textContent.trim();
+        const priceText = card.querySelector('.price').textContent.replace(/[^0-9]/g,'');
+        const price = Number(priceText) || 0;
+        const existing = cart.items.find(x=>x.id===id);
+        if(existing) existing.qty += 1; else cart.items.push({id,title,price,qty:1});
+        updateCartUI();
+        openCart();
+      });
+    });
+
+    function openCart(){ cartDrawer.setAttribute('aria-hidden','false'); overlay.hidden = false; cartDrawer.classList.add('open'); }
+    function closeCartFn(){ cartDrawer.setAttribute('aria-hidden','true'); overlay.hidden = true; cartDrawer.classList.remove('open'); }
+    cartBtn.addEventListener('click', openCart);
+    closeCart.addEventListener('click', closeCartFn);
+    overlay.addEventListener('click', closeCartFn);
+
+    document.getElementById('checkoutBtn').addEventListener('click', ()=>{
+      alert('Proceeding to checkout — in a real site this would redirect to payment/checkout flow.');
+    });
+
+    // initial UI
+    updateCartUI();
+  </script>
+</body>
+</html>

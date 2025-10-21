@@ -1,0 +1,89 @@
+:root {
+  --brand: #FFD100;
+  --dark: #1f2933;
+  --bg: #f6f7f9;
+  --card-bg: #ffffff;
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.admin-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-box {
+  background: var(--card-bg);
+  padding: 40px 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  width: 360px;
+  text-align: center;
+}
+
+.login-box h1 {
+  margin-bottom: 20px;
+  color: var(--dark);
+}
+
+.admin-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.admin-login-form label {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.admin-login-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.admin-login-form input:focus {
+  border-color: var(--brand);
+  outline: none;
+}
+
+.admin-login-form button.btn {
+  margin-top: 10px;
+  background: var(--brand);
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--dark);
+  transition: background 0.2s ease;
+}
+
+.admin-login-form button.btn:hover {
+  background: #e6bc00;
+}
+
+.note {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 10px;
+}

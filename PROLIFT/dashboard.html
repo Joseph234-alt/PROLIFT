@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard - Heavy Machines</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <a href="index.html"><img src="logo.png" alt="Heavy Machines Logo"></a>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+        <a href="logout.html">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+    <aside class="sidebar">
+      <h2>Dashboard</h2>
+      <ul>
+        <li><a href="#profile" class="active">Profile</a></li>
+        <li><a href="#orders">My Orders</a></li>
+        <li><a href="#cart">My Cart</a></li>
+        <li><a href="#settings">Settings</a></li>
+      </ul>
+    </aside>
+
+    <section class="content">
+      <div id="profile" class="card">
+        <h3>Profile Information</h3>
+        <p><strong>Name:</strong> John Doe</p>
+        <p><strong>Email:</strong> johndoe@email.com</p>
+        <p><strong>Phone:</strong> +254 700 123 456</p>
+      </div>
+
+      <div id="orders" class="card">
+        <h3>My Orders</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Order #</th>
+              <th>Item</th>
+              <th>Status</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#1001</td>
+              <td>Excavator Model X</td>
+              <td>Shipped</td>
+              <td>$45,000</td>
+            </tr>
+            <tr>
+              <td>#1002</td>
+              <td>Bulldozer D9</td>
+              <td>Processing</td>
+              <td>$60,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="cart" class="card">
+        <h3>My Cart</h3>
+        <p>You have 2 items in your cart. <a href="cart.html">View Cart</a></p>
+      </div>
+
+      <div id="settings" class="card">
+        <h3>Account Settings</h3>
+        <button class="btn">Edit Profile</button>
+        <button class="btn danger">Delete Account</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2025 Heavy Machines. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

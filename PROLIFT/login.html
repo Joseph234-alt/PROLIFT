@@ -1,0 +1,68 @@
+<!-- FILE: login.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ProLift Heavy Machinery — Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='40'><rect rx='6' width='140' height='40' fill='%23222222'/><text x='12' y='26' font-family='Arial' font-size='16' fill='%23FFD100'>ProLift</text><text x='76' y='26' font-family='Arial' font-size='12' fill='%23FFFFFF'>Machinery</text></svg>" alt="ProLift logo">
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="register.html">Register</a>
+        <a href="login.html" class="active">Login</a>
+        <button id="cartBtn" class="cart-btn" aria-label="Open cart">Cart (<span id="cartCount">0</span>)</button>
+      </nav>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </header>
+
+  <main class="container auth-container">
+    <h1>Login</h1>
+    <form class="auth-form">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+      <div class="auth-options">
+        <label><input type="checkbox" name="remember"> Remember me</label>
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+
+      <p class="muted">Don’t have an account? <a href="register.html">Register here</a></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ProLift Machinery</strong>
+        <p class="muted">Reliable heavy equipment marketplace</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="products.html">All Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.querySelector('.main-nav');
+    hamburger.addEventListener('click', ()=> nav.classList.toggle('open'));
+  </script>
+</body>
+</html>

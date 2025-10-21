@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Heavy Machines</title>
+  <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <img src="logo.png" alt="Logo">
+        <h2>Admin Panel</h2>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="active">Dashboard</a>
+        <a href="#">Manage Machines</a>
+        <a href="#">Categories</a>
+        <a href="#">Orders</a>
+        <a href="#">Users</a>
+        <a href="#">Reports</a>
+        <a href="index.html">Back to Site</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="topbar">
+        <h1>Dashboard Overview</h1>
+        <div class="admin-info">
+          <span>Welcome, Admin</span>
+          <a href="logout.html" class="logout-btn">Logout</a>
+        </div>
+      </header>
+
+      <!-- Stats Cards -->
+      <section class="stats">
+        <div class="card">
+          <h3>Total Machines</h3>
+          <p>120</p>
+        </div>
+        <div class="card">
+          <h3>Orders</h3>
+          <p>58</p>
+        </div>
+        <div class="card">
+          <h3>Users</h3>
+          <p>340</p>
+        </div>
+        <div class="card">
+          <h3>Revenue</h3>
+          <p>$1.2M</p>
+        </div>
+      </section>
+
+      <!-- Recent Activity -->
+      <section class="recent">
+        <h2>Recent Orders</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Machine</th>
+              <th>Customer</th>
+              <th>Status</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#1021</td>
+              <td>Bulldozer D9</td>
+              <td>James Kariuki</td>
+              <td><span class="status pending">Pending</span></td>
+              <td>2025-09-28</td>
+            </tr>
+            <tr>
+              <td>#1020</td>
+              <td>Excavator ZX200</td>
+              <td>Mary Njeri</td>
+              <td><span class="status completed">Completed</span></td>
+              <td>2025-09-25</td>
+            </tr>
+            <tr>
+              <td>#1019</td>
+              <td>Crane T55</td>
+              <td>Peter Otieno</td>
+              <td><span class="status shipped">Shipped</span></td>
+              <td>2025-09-20</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

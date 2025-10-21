@@ -1,0 +1,138 @@
+/* Shared Styling for All Machinery Category Pages */
+
+:root {
+  --brand: #FFD100;
+  --dark: #1f2933;
+  --bg: #f4f5f7;
+  --card-bg: #fff;
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--dark);
+}
+
+/* HEADER */
+header {
+  background: var(--dark);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--brand);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--brand);
+}
+
+/* CATEGORY SECTION */
+.category-section {
+  padding: 40px 60px;
+}
+
+.category-section h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--dark);
+}
+
+/* GRID LAYOUT */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.machine-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.machine-card:hover {
+  transform: translateY(-6px);
+}
+
+.machine-card img {
+  width: 100%;
+  border-radius: var(--radius);
+  height: 200px;
+  object-fit: cover;
+}
+
+.machine-card h2 {
+  margin-top: 15px;
+  font-size: 1.2rem;
+}
+
+.price {
+  color: var(--brand);
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+details {
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+
+.btn {
+  background: var(--brand);
+  color: var(--dark);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #e6bc00;
+}
+
+/* FOOTER */
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* RESPONSIVE GRID */
+@media (max-width: 992px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}

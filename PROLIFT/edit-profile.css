@@ -1,0 +1,151 @@
+:root {
+  --brand: #FFD100;   /* safety yellow */
+  --dark: #1f2933;    /* charcoal */
+  --muted: #6b7280;
+  --bg: #f6f7f9;
+  --card-bg: #ffffff;
+  --radius: 12px;
+}
+
+•	{
+  Box-sizing: border-box;
+  Margin: 0;
+  Padding: 0;
+  Font-family: Inter, ui-sans-serif, system-ui, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+Body {
+  Background: var(--bg);
+  Color: var(--dark);
+  Min-height: 100vh;
+  Display: flex;
+  Flex-direction: column;
+}
+
+Header.site-header {
+  Background: var(--card-bg);
+  Border-bottom: 1px solid #e6e6e6;
+  Padding: 12px 0;
+}
+
+.header-inner {
+  Max-width: 1100px;
+  Margin: 0 auto;
+  Padding: 0 16px;
+  Display: flex;
+  Justify-content: space-between;
+  Align-items: center;
+}
+
+.logo img {
+  Height: 40px;
+}
+
+.main-nav {
+  Display: flex;
+  Gap: 14px;
+}
+
+.main-nav a {
+  Text-decoration: none;
+  Font-weight: 600;
+  Color: var(--dark);
+}
+
+.main-nav a.active {
+  Color: var(--brand);
+}
+
+Main.auth-container {
+  Max-width: 460px;
+  Margin: 40px auto;
+  Padding: 28px;
+  Background: var(--card-bg);
+  Border-radius: var(--radius);
+  Box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+Main.auth-container h1 {
+  Margin-bottom: 20px;
+  Text-align: center;
+}
+
+.auth-form {
+  Display: flex;
+  Flex-direction: column;
+  Gap: 16px;
+}
+
+.auth-form label {
+  Font-weight: 600;
+  Color: var(--dark);
+}
+
+.auth-form input {
+  Padding: 10px;
+  Border: 1px solid #ccc;
+  Border-radius: 8px;
+  Font-size: 15px;
+}
+
+.auth-form input:focus {
+  Border-color: var(--brand);
+  Outline: none;
+}
+
+.auth-form button.btn {
+  Width: 100%;
+  Background: var(--brand);
+  Border: none;
+  Padding: 12px;
+  Border-radius: 8px;
+  Font-weight: 700;
+  Cursor: pointer;
+  Color: var(--dark);
+  Transition: background 0.2s ease;
+}
+
+.auth-form button.btn:hover {
+  Background: #e6bc00;
+}
+
+.auth-form p {
+  Margin-top: 12px;
+  Font-size: 14px;
+  Text-align: center;
+}
+
+.auth-form p a {
+  Color: var(--brand);
+  Text-decoration: none;
+}
+
+Footer.site-footer {
+  Background: #0b1220;
+  Color: white;
+  Padding: 20px 0;
+  Margin-top: auto;
+}
+
+.footer-inner {
+  Max-width: 1100px;
+  Margin: 0 auto;
+  Padding: 0 16px;
+  Display: flex;
+  Justify-content: space-between;
+  Align-items: center;
+}
+
+.footer-nav a {
+  Color: #d1d5db;
+  Text-decoration: none;
+  Margin-left: 14px;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  Main.auth-container {
+    Margin: 20px;
+    Padding: 20px;
+  }
+}
