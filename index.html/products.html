@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Heavy Machinery Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">HeavyMachinery</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contacts.html">Contact</a></li>
+        <li><a href="account.html">Account</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Products Section -->
+  <section>
+    <h2>All Products</h2>
+    <div class="grid">
+      <!-- Product 1 -->
+      <div class="card">
+        <h3>CAT D6 Bulldozer</h3>
+        <button class="dropdown-btn">▼ Description</button>
+        <div class="dropdown-content">
+          <p>The CAT D6 bulldozer is designed for maximum durability with advanced hydraulics, fuel efficiency, and operator comfort.</p>
+        </div>
+        <a href="product-cat-d6.html" class="btn">View Details</a>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="card">
+        <h3>KOMATSU PC210 Excavator</h3>
+        <button class="dropdown-btn">▼ Description</button>
+        <div class="dropdown-content">
+          <p>The KOMATSU PC210 excavator is built for heavy digging jobs, offering efficient performance and low operating costs.</p>
+        </div>
+        <a href="product-komatsu-pc210.html" class="btn">View Details</a>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="card">
+        <h3>John Deere 944K Loader</h3>
+        <button class="dropdown-btn">▼ Description</button>
+        <div class="dropdown-content">
+          <p>The John Deere 944K loader delivers high productivity, reliable power, and easy maintenance for material handling.</p>
+        </div>
+        <a href="product-john-deere-944k.html" class="btn">View Details</a>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="card">
+        <h3>Liebherr LTM 1100 Crane</h3>
+        <button class="dropdown-btn">▼ Description</button>
+        <div class="dropdown-content">
+          <p>The Liebherr LTM 1100 crane offers excellent lifting capacity, mobility, and safety for demanding lifting operations.</p>
+        </div>
+        <a href="product-liebherr-ltm1100.html" class="btn">View Details</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 HeavyMachinery Store. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript for dropdown -->
+  <script>
+    const dropdownButtons = document.querySelectorAll(".dropdown-btn");
+
+    dropdownButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const content = btn.nextElementSibling;
+        content.classList.toggle("show");
+        btn.textContent = content.classList.contains("show") 
+          ? "▲ Hide Description" 
+          : "▼ Description";
+      });
+    });
+  </script>
+</body>
+</html>
